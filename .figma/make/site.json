@@ -1,0 +1,12 @@
+{
+  "title": "DentalFort - Clínica Dental",
+  "language": "es",
+  "description": "Clínica dental familiar en Sabadell. Odontología general, ortodoncia con brackets, implantes, prótesis, estética dental y urgencias.",
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
